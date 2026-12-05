@@ -1,2 +1,0 @@
-# LUCI
-## projeto né trops
